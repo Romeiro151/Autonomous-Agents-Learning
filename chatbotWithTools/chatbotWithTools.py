@@ -18,11 +18,6 @@ model = os.environ["OLLAMA_MODEL"]
 llm = ChatOllama(model=model, 
                 base_url=base_url,
                 temperature = 0,
-                # top_k = 15,
-                # top_p = 1,
-                # min_p = 0.3,
-                # repeat_penalty = 1.5,
-                # repeat_last_n = 64,
                 client_kwargs={"headers": {"Authorization": f"Bearer {api_key}"}}
                 )
 
